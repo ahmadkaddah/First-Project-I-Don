@@ -1,4 +1,12 @@
+<div align="center">
+
 # 🌱 My First Website
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+
+</div>
+
+---
 
 My first personal website project — where I started learning how to build and style web pages.
 
@@ -16,11 +24,12 @@ My first personal website project — where I started learning how to build and 
 
 ## Built with | التقنيات المستخدمة
 
-- HTML
-- CSS
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
-## Run locally | التشغيل محلياً
+---
 
-Open `index.html` in your browser.
+<div align="center">
 
-افتح ملف `index.html` في المتصفح.
+Made by [Ahmad Kaddah](https://github.com/ahmadkaddah) ✨
+
+</div>
